@@ -1,0 +1,28 @@
+//  npm install -D tailwindcss postcss autoprefixer
+//  npx tailwindcss init -p
+
+// verranno creati questi due file
+
+// tailwind.config.js e postcss.config.js
+
+// inserire questo in (tailwind.config.js)
+
+// /** @type {import('tailwindcss').Config} */
+// export default {
+//   content: [
+//     "./index.html",
+//     "./src/**/*.{vue,js,ts,jsx,tsx}",
+//   ],
+//   theme: {
+//     extend: {},
+//   },
+//   plugins: [],
+// }
+
+// e questo nel css globale ovvero style.css
+
+// @tailwind base;
+// @tailwind components;
+// @tailwind utilities;
+
+// e fare npm run dev

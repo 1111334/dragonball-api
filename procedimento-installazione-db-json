@@ -1,0 +1,9 @@
+npm install json-server --save-dev
+
+creare file db.json e creare un array di oggetti
+
+{
+    "todos": [] 
+}
+ e inserire questo nel package.json nello script 
+"json-server": "json-server --watch db.json --port 3001"

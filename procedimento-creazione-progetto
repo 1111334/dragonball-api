@@ -1,0 +1,9 @@
+npm create vite@latest
+
+√ Project name: ... dragon-ball-api
+√ Select a framework: » Vue
+√ Select a variant: » JavaScript
+
+cd dragon-ball-api
+  npm install
+  npm run dev

@@ -1,0 +1,50 @@
+// npm install vue-router@next
+
+// npm install
+
+// creare file router.js
+
+// import { createRouter, createWebHistory } from 'vue-router'
+// import Home from './Home.vue'
+// import About from './About.vue'
+// import Contatti from './Contatti.vue'
+
+// const routes = [
+//     {
+//         path: '/',
+//         name: 'Home',
+//         component: Home
+//     },
+//     {
+//         path: '/about',
+//         name: 'About',
+//         component: About
+//     },
+//     {
+//         path: '/contacts',
+//         name: 'Contatti',
+//         component: Contatti
+//     }
+// ]
+
+// const router = createRouter({
+//     history: createWebHistory(),
+//     routes
+// })
+
+// export default router
+
+// creare file 
+// Home.js
+// About.js
+// Contatti.js
+
+// e inserire template
+
+// e inserire questi nel main.js
+
+// import router from './router.js'
+
+// createApp(App).use(router).mount('#app')
+
+//e questo su APP.vue <router-view></router-view> all'interno del template
